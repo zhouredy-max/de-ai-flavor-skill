@@ -1,0 +1,6 @@
+name: de-ai-flavor
+title: 去 AI 味
+description: >-
+  Remove the "AI flavor" from a draft so it reads like a person wrote it. Pick the use first: (1) formal press release, written to press-release standards (accurate headline, 5W lead, inverted pyramid, no stock phrases) — diagnose first with a report listing every AI-flavored sentence and its flaw type, then rewrite; (2) standard/rule document, rewritten inside the user's fixed template (format handled by the doc-template skill) — diagnose first, then rewrite; (3) everyday email replies, drafted in the user's own voice learned from a batch of their past emails and saved as a reusable voice profile — no diagnosis step, draft directly. The method works in any language; examples are mainly in Chinese. Use when the user sends a draft and says to remove the AI flavor, make it sound human, or asks whether a passage sounds AI-written.
+category: Writing
+include_in_prompt: true
